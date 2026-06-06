@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+
+# Environment / secrets
+.env
+*.local
+
+# OS cruft
+.DS_Store
